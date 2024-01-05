@@ -1,0 +1,1 @@
+This is a simple weather app that allows users to check the current weather conditions for a specific location. The app is built using HTML, CSS, and JavaScript, and it utilizes a weather API to fetch real-time weather data.
